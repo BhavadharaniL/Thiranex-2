@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Alex Morgan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Noise overlay -->
+  <div class="noise"></div>
+
+  <!-- Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-logo">AM</div>
+    <ul class="nav-links">
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-status">
+      <span class="status-dot"></span>
+      <span>Available for work</span>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-grid">
+      <div class="hero-number">01</div>
+      <div class="hero-content">
+        <div class="hero-label">Full-Stack Developer</div>
+        <h1 class="hero-title">
+          <span class="line">Crafting</span>
+          <span class="line italic">digital</span>
+          <span class="line">experiences</span>
+        </h1>
+        <p class="hero-desc">
+          I build thoughtful, high-performance web applications that bridge elegant design with robust engineering.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Work</a>
+          <a href="#contact" class="btn btn-ghost">Get in Touch →</a>
+        </div>
+      </div>
+      <div class="hero-aside">
+        <div class="hero-stat">
+          <span class="stat-num">5+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="hero-stat">
+          <span class="stat-num">40+</span>
+          <span class="stat-label">Projects Shipped</span>
+        </div>
+        <div class="hero-stat">
+          <span class="stat-num">12</span>
+          <span class="stat-label">Happy Clients</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <div class="section-header">
+      <span class="section-num">02</span>
+      <h2 class="section-title">About Me</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-image-wrap">
+        <div class="about-image">
+          <div class="image-placeholder">
+            <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="100" cy="75" r="40" fill="var(--accent)"/>
+              <ellipse cx="100" cy="170" rx="65" ry="45" fill="var(--accent)"/>
+            </svg>
+          </div>
+        </div>
+        <div class="about-badge">
+          <span class="badge-icon">⚡</span>
+          <span>Open to freelance</span>
+        </div>
+      </div>
+      <div class="about-content">
+        <p class="about-lead">
+          I'm a full-stack developer passionate about building products that make a difference.
+        </p>
+        <p class="about-body">
+          With a strong foundation in modern web technologies, I specialize in creating scalable applications using React, Node.js, and cloud infrastructure. I love the challenge of turning complex problems into clean, user-friendly solutions.
+        </p>
+        <p class="about-body">
+          When I'm not coding, you'll find me contributing to open-source projects, writing technical articles, or exploring new frameworks and tools.
+        </p>
+        <div class="about-tags">
+          <span class="tag">React.js</span>
+          <span class="tag">Node.js</span>
+          <span class="tag">PostgreSQL</span>
+          <span class="tag">MongoDB</span>
+          <span class="tag">Docker</span>
+          <span class="tag">AWS</span>
+        </div>
+        <a href="#" class="btn btn-outline download-btn">
+          <span>Download Resume</span>
+          <span class="btn-icon">↓</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="projects" id="projects">
+    <div class="section-header">
+      <span class="section-num">03</span>
+      <h2 class="section-title">Selected Work</h2>
+    </div>
+
+    <div class="projects-filter">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
+      <button class="filter-btn" data-filter="frontend">Frontend</button>
+      <button class="filter-btn" data-filter="backend">Backend</button>
+    </div>
+
+    <div class="projects-grid" id="projectsGrid">
+      <!-- Populated by JS -->
+      <div class="projects-loading">
+        <div class="spinner"></div>
+        <span>Loading projects...</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="skills" id="skills">
+    <div class="section-header">
+      <span class="section-num">04</span>
+      <h2 class="section-title">Expertise</h2>
+    </div>
+    <div class="skills-layout">
+      <div class="skills-col">
+        <h3 class="skills-cat">Frontend</h3>
+        <div class="skill-bars">
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>React / Next.js</span>
+              <span>95%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>TypeScript</span>
+              <span>88%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>CSS / Tailwind</span>
+              <span>92%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>Vue.js</span>
+              <span>75%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="skills-col">
+        <h3 class="skills-cat">Backend</h3>
+        <div class="skill-bars">
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>Node.js / Express</span>
+              <span>90%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>Python / Django</span>
+              <span>82%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>PostgreSQL / MySQL</span>
+              <span>87%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="87"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>MongoDB</span>
+              <span>85%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="skills-col">
+        <h3 class="skills-cat">DevOps & Tools</h3>
+        <div class="skill-bars">
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>Docker / Kubernetes</span>
+              <span>78%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>AWS / GCP</span>
+              <span>80%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>CI/CD (GitHub Actions)</span>
+              <span>85%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>Linux / Shell</span>
+              <span>83%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="83"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <div class="section-header">
+      <span class="section-num">05</span>
+      <h2 class="section-title">Let's Talk</h2>
+    </div>
+    <div class="contact-layout">
+      <div class="contact-left">
+        <p class="contact-lead">Have a project in mind? I'd love to hear about it.</p>
+        <div class="contact-info">
+          <div class="contact-item">
+            <span class="contact-label">Email</span>
+            <a href="mailto:alex@portfolio.dev" class="contact-value">alex@portfolio.dev</a>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">Location</span>
+            <span class="contact-value">San Francisco, CA</span>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">Availability</span>
+            <span class="contact-value">Open to opportunities</span>
+          </div>
+        </div>
+        <div class="social-links">
+          <a href="#" class="social-link">GitHub</a>
+          <a href="#" class="social-link">LinkedIn</a>
+          <a href="#" class="social-link">Twitter</a>
+          <a href="#" class="social-link">Dribbble</a>
+        </div>
+      </div>
+      <div class="contact-right">
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label class="form-label" for="name">Name</label>
+            <input class="form-input" type="text" id="name" name="name" placeholder="Your full name" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="email">Email</label>
+            <input class="form-input" type="email" id="email" name="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="subject">Subject</label>
+            <input class="form-input" type="text" id="subject" name="subject" placeholder="Project inquiry" />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="message">Message</label>
+            <textarea class="form-input form-textarea" id="message" name="message" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+            <span class="btn-text">Send Message</span>
+            <span class="btn-icon">→</span>
+          </button>
+          <div class="form-status" id="formStatus"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <span class="footer-logo">AM</span>
+        <span class="footer-copy">© 2025 Alex Morgan. All rights reserved.</span>
+      </div>
+      <div class="footer-right">
+        <span class="footer-made">Crafted with ♥ & Coffee</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
